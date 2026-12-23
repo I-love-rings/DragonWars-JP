@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.bdf -text
+fonts/**/*.txt -text
+text/dwjp_*.txt -text

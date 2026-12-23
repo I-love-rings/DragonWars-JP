@@ -1,0 +1,30 @@
+#include <windows.h>
+100 RCDATA "../build/font.bin"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_DLL
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "041104B0"
+    BEGIN
+      VALUE "CompanyName", "I-love-rings"
+      VALUE "Comments", L"\x975e\x516c\x5f0f\x306e\x65e5\x672c\x8a9e\x5316\x30d1\x30c3\x30c1 https://github.com/I-love-rings/DragonWars-JP"
+      VALUE "FileDescription", L"Dragon Wars \x65e5\x672c\x8a9e\x5316\x30d1\x30c3\x30c1"
+      VALUE "FileVersion", "1.0.0"
+      VALUE "InternalName", "winmm"
+      VALUE "LegalCopyright", "Translation and code: I-love-rings / Font: Shinonome (Public Domain), /efont/"
+      VALUE "OriginalFilename", "winmm.dll"
+      VALUE "ProductName", L"Dragon Wars \x65e5\x672c\x8a9e\x5316\x30d1\x30c3\x30c1"
+      VALUE "ProductVersion", "1.0.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0411, 0x04B0
+  END
+END
